@@ -3,7 +3,7 @@
 ===== README.md =====
 > **Experimental only. Not a product.** There is no spendable L1 stable on Kaspa, and no credible alternative on the horizon. Until the unit of account and the sequencing path are settled, production dapps are not a useful allocation of time or capital.
 >
-> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](https://github.com/STP-KAS/kns-spec/blob/dd07036/DISCLAIMER.md)
+> Do not use wallet integrations on this GitHub. [DISCLAIMER.md](https://github.com/STP-KAS/kns-spec/blob/dd07036/DISCLAIMER.md)
 
 # KNS implementer kit
 
@@ -98,7 +98,7 @@ MIT. Inscription protocol belongs to KNS. `KasName.sil` is compiled with officia
 
 KasWare integration notes were removed on 17 Sep 2026.
 
-Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit.
+Do not use wallet integrations on this GitHub.
 
 Someone posts a Kaspa GitHub link and says it shipped. Open the link. Does it show a proposal, a development branch, a release, or an activation announcement? Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
 
@@ -313,7 +313,7 @@ Not [app.knsdomains.org](https://app.knsdomains.org). Not a deployed global regi
 
 Wallet integration notes were removed on 17 Sep 2026.
 
-Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Official KNS wallet docs remain upstream. This repo will not duplicate them.
+Do not use wallet integrations on this GitHub. Official KNS wallet docs remain upstream. This repo will not duplicate them.
 
 Someone posts a Kaspa GitHub link and says it shipped. Open the link. Does it show a proposal, a development branch, a release, or an activation announcement? Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
 
